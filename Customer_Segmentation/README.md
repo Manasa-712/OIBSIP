@@ -1,21 +1,25 @@
-Customer Segmentation – OIBSIP Internship
-Objective
-Segment customers into groups using K-Means clustering to inform targeted marketing.
+# Customer Segmentation
 
-Dataset
-ifood_df.csv (marketing analytics dataset provided in internship PDF)
+## Objective
+To perform customer segmentation using clustering techniques in order to group customers based on their behavior and purchasing patterns for better business decision-making.
 
-Steps performed
-Loaded data and removed irrelevant columns (Z_CostContact, Z_Revenue).
-Performed basic cleaning and no-missing check.
-Selected behavioral and demographic numeric features (Income, Age, MntTotal, NumWebPurchases, etc.).
-Scaled features with StandardScaler.
-Determined optimal k using Elbow and Silhouette methods.
-Applied K-Means and visualized clusters using PCA.
-Analyzed cluster profiles and business metrics (Response, AcceptedCmpOverall, Complain).
-Saved segmented dataset: segmented_customers.csv.
-Files
-customer_segmentation.ipynb
-raw_customers.csv
-segmented_customers.csv
-cluster_summary.csv
+## Steps Performed
+1. Loaded the customer dataset.
+2. Inspected the dataset structure, data types, and missing values.
+3. Cleaned the data by handling missing values and removing irrelevant columns.
+4. Selected important numerical features related to customer behavior.
+5. Scaled the data using StandardScaler.
+6. Applied the K-Means clustering algorithm to segment customers.
+7. Determined the optimal number of clusters using the Elbow method.
+8. Visualized customer segments using PCA.
+9. Analyzed cluster characteristics and generated insights.
+10. Saved the final segmented dataset as `segmented_customers.csv`.
+
+## Files Included
+- customer_segmentation.ipynb
+- raw_customers.csv
+- segmented_customers.csv
+- cluster_summary.csv
+
+## Output
+A segmented customer dataset with cluster labels and an analysis notebook that provides insights into different customer groups.
